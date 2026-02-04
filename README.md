@@ -1,4 +1,4 @@
-# EDA-Layoffs
+# EDA Layoffs
 
 ## Project Overview
 This project analyzes global tech layoffs between **2020 and 2023** using **MySQL**.  
